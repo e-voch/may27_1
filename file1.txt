@@ -1,1 +1,3 @@
-The first file
+Just sample line added
+Just sample line added  -2
+Just sample line added -3
